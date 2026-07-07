@@ -1,0 +1,406 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Book Online | FreshFold Laundry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#001e31",
+                        "secondary-container": "#65beff",
+                        "surface-tint": "#3a608d",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#dae4ee",
+                        "primary": "#002546",
+                        "tertiary-container": "#313b43",
+                        "surface-container-low": "#f0f3ff",
+                        "inverse-primary": "#a4c9fc",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#e7eeff",
+                        "tertiary-fixed-dim": "#bec8d1",
+                        "on-primary-fixed-variant": "#204874",
+                        "surface": "#f9f9ff",
+                        "primary-container": "#0d3b66",
+                        "on-tertiary-fixed": "#131d24",
+                        "tertiary": "#1c252d",
+                        "on-surface": "#111c2c",
+                        "secondary": "#006495",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f9f9ff",
+                        "on-primary-container": "#81a6d7",
+                        "surface-container-high": "#dee8ff",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#42474f",
+                        "primary-fixed": "#d3e4ff",
+                        "on-primary-fixed": "#001c38",
+                        "on-secondary-fixed-variant": "#004b72",
+                        "surface-variant": "#d8e3fa",
+                        "on-secondary-container": "#004b72",
+                        "surface-dim": "#cfdaf1",
+                        "surface-container-highest": "#d8e3fa",
+                        "outline-variant": "#c3c6d0",
+                        "inverse-surface": "#263142",
+                        "on-tertiary-container": "#9ba5ae",
+                        "secondary-fixed": "#cbe6ff",
+                        "on-tertiary-fixed-variant": "#3e4850",
+                        "primary-fixed-dim": "#a4c9fc",
+                        "secondary-fixed-dim": "#90cdff",
+                        "error-container": "#ffdad6",
+                        "on-background": "#111c2c",
+                        "outline": "#737780"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "xs": "4px",
+                        "margin-desktop": "64px",
+                        "base": "4px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "xl": "40px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-xl": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b border-outline-variant shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-4">
+<div class="font-headline-md text-headline-md font-bold text-primary">FreshFold</div>
+<nav aria-label="Main navigation">
+<ul class="hidden md:flex items-center gap-lg" role="list">
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="index.html">Home</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="our service.html">Services</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="pricing.html">Pricing</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="about.html">About Us</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="faq.html">FAQ</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="contact.html">Contact</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="prototype.html">Prototype</a></li>
+</ul>
+</nav>
+<button class="md:hidden text-primary p-2 focus:outline-none focus:ring-2 focus:ring-secondary rounded-lg" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<a href="book.html" class="hidden md:block"><button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md active:scale-95 transition-transform duration-200">Book Now</button></a>
+</div>
+<div class="fixed inset-0 bg-black/30 z-40 transition-opacity duration-300 opacity-0 pointer-events-none md:hidden" id="menuOverlay"></div>
+<div class="fixed top-0 right-0 h-full w-72 max-w-[85vw] bg-surface z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out md:hidden" id="mobileMenu">
+<div class="flex items-center justify-between px-margin-desktop py-4 border-b border-outline-variant">
+<span class="font-headline-md text-headline-md font-bold text-primary">Menu</span>
+<button class="text-primary p-2 focus:outline-none focus:ring-2 focus:ring-secondary rounded-lg" id="menuClose" aria-label="Close navigation menu">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<ul class="flex flex-col px-margin-desktop py-lg space-y-md" role="list">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="index.html">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="our service.html">Services</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="pricing.html">Pricing</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="about.html">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="faq.html">FAQ</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="contact.html">Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="prototype.html">Prototype</a></li>
+</ul>
+<div class="px-margin-desktop pt-md border-t border-outline-variant/50">
+<a href="book.html" class="block bg-primary text-on-primary text-center px-lg py-md rounded-lg font-label-md active:scale-95 transition-transform duration-200">Book Now</a>
+</div>
+</nav>
+</div>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<!-- Header Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center mb-xl">
+<div>
+<h1 class="font-headline-xl text-headline-xl text-primary mb-md">Schedule Your <span class="text-secondary">Fresh Start</span></h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">Experience the ultimate convenience in professional laundry care. Select your services, pick a time, and let us handle the rest with precision and care.</p>
+</div>
+<div class="relative h-64 lg:h-96">
+<img alt="Clean Laundry" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB20vOto8X1mC_P-dgzS1H_S1_4JdqkTZ9zJzJspaV-hPbUsavrXMQykiC6ZF1EgKKP5cTl94wr1-k4gXiHdVbZfG7IhnMUV9JHFcL3bvTQM12LJDU01se2pp-mji2tuoqngcSdFZ5VvmyV32i50Q9d0uGHwIUyFgqnp5eDLWAC4nIKg6_Z7vShwEZnFVUhPwnaN3D_gYlEGQA52TNej88p4oJWway6SYTtBxjqyy3MhMCN4lA9aflXKC3je9ePo8PQ-o9fCNB9mMQ">
+</div>
+</section>
+<!-- Booking Interface -->
+<div class="bg-white rounded-xl custom-shadow border border-outline-variant overflow-hidden">
+<!-- Progress Indicator -->
+<div class="bg-surface-container px-lg py-md border-b border-outline-variant">
+<div class="flex items-center justify-between max-w-3xl mx-auto">
+<!-- Step 1 Indicator -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary font-bold transition-all duration-300" id="ind-1">1</div>
+<span class="text-label-sm font-label-sm text-primary">Service</span>
+</div>
+<div class="flex-1 h-0.5 mx-xs bg-outline-variant mb-4 relative">
+<div class="absolute left-0 top-0 h-full bg-primary w-0 transition-all duration-500" id="prog-1"></div>
+</div>
+<!-- Step 2 Indicator -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-high text-on-surface-variant font-bold transition-all duration-300" id="ind-2">2</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Time</span>
+</div>
+<div class="flex-1 h-0.5 mx-xs bg-outline-variant mb-4 relative">
+<div class="absolute left-0 top-0 h-full bg-primary w-0 transition-all duration-500" id="prog-2"></div>
+</div>
+<!-- Step 3 Indicator -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-high text-on-surface-variant font-bold transition-all duration-300" id="ind-3">3</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Contact</span>
+</div>
+<div class="flex-1 h-0.5 mx-xs bg-outline-variant mb-4 relative">
+<div class="absolute left-0 top-0 h-full bg-primary w-0 transition-all duration-500" id="prog-3"></div>
+</div>
+<!-- Step 4 Indicator -->
+<div class="flex flex-col items-center gap-xs">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-high text-on-surface-variant font-bold transition-all duration-300" id="ind-4">4</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Payment</span>
+</div>
+</div>
+</div>
+<form class="p-lg md:p-xl min-h-[400px]" id="bookingForm">
+<!-- Step 1: Service Selection -->
+<div class="step-transition step-active" id="step-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">What can we clean for you?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<label class="group cursor-pointer border border-outline-variant rounded-xl p-md hover:border-secondary hover:bg-surface-container-low transition-all duration-200">
+<input class="hidden peer" name="service" type="radio" value="wash-fold">
+<div class="flex flex-col h-full peer-checked:text-secondary">
+<span class="material-symbols-outlined text-4xl mb-sm" data-icon="local_laundry_service">local_laundry_service</span>
+<h3 class="font-bold text-lg mb-xs">Wash &amp; Fold</h3>
+<p class="text-sm text-on-surface-variant mb-md">Perfect for everyday clothes. We wash, dry, and fold them to perfection.</p>
+<span class="mt-auto font-bold text-secondary">$1.75/lb</span>
+<div class="hidden peer-checked:block absolute top-2 right-2 text-secondary"><span class="material-symbols-outlined">check_circle</span></div>
+</div>
+</label>
+<!-- Card 2 -->
+<label class="group cursor-pointer border border-outline-variant rounded-xl p-md hover:border-secondary hover:bg-surface-container-low transition-all duration-200">
+<input class="hidden peer" name="service" type="radio" value="dry-clean">
+<div class="flex flex-col h-full peer-checked:text-secondary">
+<span class="material-symbols-outlined text-4xl mb-sm" data-icon="dry_cleaning">dry_cleaning</span>
+<h3 class="font-bold text-lg mb-xs">Dry Cleaning</h3>
+<p class="text-sm text-on-surface-variant mb-md">Premium care for your delicate items and professional attire.</p>
+<span class="mt-auto font-bold text-secondary">From $5.00</span>
+</div>
+</label>
+<!-- Card 3 -->
+<label class="group cursor-pointer border border-outline-variant rounded-xl p-md hover:border-secondary hover:bg-surface-container-low transition-all duration-200">
+<input class="hidden peer" name="service" type="radio" value="bedding">
+<div class="flex flex-col h-full peer-checked:text-secondary">
+<span class="material-symbols-outlined text-4xl mb-sm" data-icon="bed">bed</span>
+<h3 class="font-bold text-lg mb-xs">Bedding &amp; Linens</h3>
+<p class="text-sm text-on-surface-variant mb-md">Bulky items like comforters and sheets cleaned and sanitized.</p>
+<span class="mt-auto font-bold text-secondary">From $15.00</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 2: Date & Time -->
+<div class="step-transition step-hidden" id="step-2">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">When should we arrive?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<div>
+<label class="font-label-md text-on-surface-variant block mb-sm">Select Pickup Date</label>
+<input class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all" type="date">
+</div>
+<div>
+<label class="font-label-md text-on-surface-variant block mb-sm">Preferred Time Window</label>
+<select class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-all">
+<option>8:00 AM - 10:00 AM</option>
+<option>10:00 AM - 12:00 PM</option>
+<option>1:00 PM - 3:00 PM</option>
+<option>3:00 PM - 5:00 PM</option>
+<option>6:00 PM - 8:00 PM</option>
+</select>
+</div>
+</div>
+<div class="mt-lg p-md bg-surface-container-low rounded-xl border border-secondary/20 flex items-center gap-md">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<p class="text-sm text-on-surface-variant">We provide a 24-hour turnaround for standard Wash &amp; Fold orders.</p>
+</div>
+</div>
+<!-- Step 3: Address & Contact -->
+<div class="step-transition step-hidden" id="step-3">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">Where are we going?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="col-span-full">
+<label class="font-label-md text-on-surface-variant block mb-sm">Street Address</label>
+<input class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary outline-none" placeholder="123 Fresh Lane" type="text">
+</div>
+<div>
+<label class="font-label-md text-on-surface-variant block mb-sm">Apartment / Suite</label>
+<input class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary outline-none" placeholder="Apt 4B" type="text">
+</div>
+<div>
+<label class="font-label-md text-on-surface-variant block mb-sm">Phone Number</label>
+<input class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary outline-none" placeholder="(555) 000-0000" type="tel">
+</div>
+<div class="col-span-full">
+<label class="font-label-md text-on-surface-variant block mb-sm">Special Instructions (Gate codes, pet warnings, etc.)</label>
+<textarea class="w-full p-md border border-outline-variant rounded-lg focus:ring-2 focus:ring-secondary outline-none" placeholder="Drop off at side porch..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Step 4: Payment -->
+<div class="step-transition step-hidden" id="step-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">Almost there! Payment details</h2>
+<div class="max-w-xl mx-auto">
+<div class="bg-surface-container rounded-xl p-lg border border-outline-variant mb-lg">
+<h3 class="font-bold mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+                                Order Summary
+                            </h3>
+<div class="flex justify-between mb-sm">
+<span class="">Wash &amp; Fold Service</span>
+<span class="font-bold">Estimate $35.00</span>
+</div>
+<div class="flex justify-between mb-sm">
+<span class="">Delivery Fee</span>
+<span class="text-secondary font-bold">FREE</span>
+</div>
+<div class="border-t border-outline-variant mt-md pt-md flex justify-between">
+<span class="font-bold text-lg">Total Estimate</span>
+<span class="font-bold text-lg text-primary">$35.00*</span>
+</div>
+<p class="text-[10px] text-on-surface-variant mt-sm italic">*Final price calculated after weighing your laundry.</p>
+</div>
+<div class="space-y-md">
+<label class="flex items-center gap-md p-md border border-outline-variant rounded-lg cursor-pointer hover:bg-surface-container-low">
+<input checked="" class="text-secondary" name="payment" type="radio">
+<span class="material-symbols-outlined" data-icon="credit_card">credit_card</span>
+<span class="font-medium">Credit or Debit Card</span>
+</label>
+<label class="flex items-center gap-md p-md border border-outline-variant rounded-lg cursor-pointer hover:bg-surface-container-low">
+<input class="text-secondary" name="payment" type="radio">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-medium">Digital Wallet (Apple/Google Pay)</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Navigation Controls -->
+<div class="flex justify-between items-center mt-xl pt-lg border-t border-outline-variant">
+<button class="invisible px-lg py-sm font-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-sm" id="prevBtn" type="button">
+<span class="material-symbols-outlined">arrow_back</span>
+                        Back
+                    </button>
+<button class="bg-primary text-on-primary px-xl py-sm rounded-lg font-label-md active:scale-95 transition-transform duration-200 flex items-center gap-sm" id="nextBtn" type="button">
+                        Next Step
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="hidden bg-secondary text-on-primary px-xl py-sm rounded-lg font-label-md active:scale-95 transition-transform duration-200 shadow-lg" id="submitBtn" type="submit">
+                        Confirm Order
+                    </button>
+</div>
+</form>
+</div>
+<!-- Trust Badges -->
+<div class="mt-xl grid grid-cols-2 md:grid-cols-4 gap-lg">
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-xs icon-filled" data-icon="verified_user">verified_user</span>
+<p class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">Secure Payment</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-xs icon-filled" data-icon="schedule">schedule</span>
+<p class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">24h Turnaround</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-xs icon-filled" data-icon="eco">eco</span>
+<p class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">Eco-Friendly Soap</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-xs icon-filled" data-icon="star">star</span>
+<p class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">5-Star Rated</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-tertiary-fixed-dim mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-desktop py-xl">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-tertiary-fixed mb-md">FreshFold</div>
+<p class="text-body-md font-body-md">Professional care for your clothes. Clean, crisp, and delivered to your door.</p>
+<div class="flex gap-md flex-wrap mt-md">
+<a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+<a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+<a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+<a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+<a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+</div>
+</div>
+<div>
+<h4 class="text-tertiary-fixed font-bold mb-md uppercase text-sm tracking-widest">Services</h4>
+<ul class="space-y-sm">
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">Wash &amp; Fold</a></li>
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">Dry Cleaning</a></li>
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">Pickup &amp; Delivery</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-tertiary-fixed font-bold mb-md uppercase text-sm tracking-widest">Support</h4>
+<ul class="space-y-sm">
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">FAQ</a></li>
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="hover:text-on-primary-container transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-tertiary-fixed font-bold mb-md uppercase text-sm tracking-widest">Newsletter</h4>
+<p class="mb-md text-sm">Join 5,000+ happy customers.</p>
+<div class="flex gap-xs">
+<input class="bg-tertiary-container border-none rounded p-sm text-sm focus:ring-1 focus:ring-secondary w-full" placeholder="Email" type="email">
+<button class="bg-secondary text-on-primary p-sm rounded active:scale-95 transition-transform"><span class="material-symbols-outlined text-sm">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop py-md border-t border-tertiary-container text-xs text-center">
+            © 2024 FreshFold Laundry Services. All rights reserved. Professional Care for Your Clothes.
+        </div>
+<div class="max-w-7xl mx-auto px-margin-desktop pb-lg">
+            <div class="flex items-center justify-center gap-sm flex-wrap">
+                <img alt="Craft Idea's Studio Logo" class="object-contain craft-logo" src="BOX LOGO VERSION 2.png">
+                <span class="font-label-sm text-label-sm text-tertiary-fixed-dim">
+                    Made By: <a href="https://sites.google.com/view/craft-ideas-studio/home" target="_blank" rel="noopener noreferrer" class="text-secondary-container hover:text-white transition-colors duration-200 hover:underline">Craft Idea's Studio</a>
+                </span>
+            </div>
+        </div>
+</footer>
+<script src="script.js" defer></script>
+</body></html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Contact Us | FreshFold Laundry Services</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="style.css">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#001e31",
+                      "secondary-container": "#65beff",
+                      "surface-tint": "#3a608d",
+                      "inverse-on-surface": "#ebf1ff",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#dae4ee",
+                      "primary": "#002546",
+                      "tertiary-container": "#313b43",
+                      "surface-container-low": "#f0f3ff",
+                      "inverse-primary": "#a4c9fc",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f9f9ff",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#e7eeff",
+                      "tertiary-fixed-dim": "#bec8d1",
+                      "on-primary-fixed-variant": "#204874",
+                      "surface": "#f9f9ff",
+                      "primary-container": "#0d3b66",
+                      "on-tertiary-fixed": "#131d24",
+                      "tertiary": "#1c252d",
+                      "on-surface": "#111c2c",
+                      "secondary": "#006495",
+                      "error": "#ba1a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "background": "#f9f9ff",
+                      "on-primary-container": "#81a6d7",
+                      "surface-container-high": "#dee8ff",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#42474f",
+                      "primary-fixed": "#d3e4ff",
+                      "on-primary-fixed": "#001c38",
+                      "on-secondary-fixed-variant": "#004b72",
+                      "surface-variant": "#d8e3fa",
+                      "on-secondary-container": "#004b72",
+                      "surface-dim": "#cfdaf1",
+                      "surface-container-highest": "#d8e3fa",
+                      "outline-variant": "#c3c6d0",
+                      "inverse-surface": "#263142",
+                      "on-tertiary-container": "#9ba5ae",
+                      "secondary-fixed": "#cbe6ff",
+                      "on-tertiary-fixed-variant": "#3e4850",
+                      "primary-fixed-dim": "#a4c9fc",
+                      "secondary-fixed-dim": "#90cdff",
+                      "error-container": "#ffdad6",
+                      "on-background": "#111c2c",
+                      "outline": "#737780"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "8px",
+                      "xs": "4px",
+                      "margin-desktop": "64px",
+                      "base": "4px",
+                      "md": "16px",
+                      "lg": "24px",
+                      "xl": "40px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-xl": ["Montserrat"],
+                      "headline-md": ["Montserrat"],
+                      "body-lg": ["Inter"],
+                      "headline-lg-mobile": ["Montserrat"],
+                      "headline-lg": ["Montserrat"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b border-outline-variant shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-4">
+<div class="font-headline-md text-headline-md font-bold text-primary">FreshFold</div>
+<nav aria-label="Main navigation">
+<ul class="hidden md:flex items-center gap-lg" role="list">
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="index.html">Home</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="our service.html">Services</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="pricing.html">Pricing</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="about.html">About Us</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="faq.html">FAQ</a></li>
+<li><a class="text-secondary font-bold border-b-2 border-secondary font-body-md" href="contact.html">Contact</a></li>
+<li><a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="prototype.html">Prototype</a></li>
+</ul>
+</nav>
+<button class="md:hidden text-primary p-2 focus:outline-none focus:ring-2 focus:ring-secondary rounded-lg" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<a href="book.html" class="hidden md:block"><button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md active:scale-95 transition-transform duration-200">Book Now</button></a>
+</div>
+<div class="fixed inset-0 bg-black/30 z-40 transition-opacity duration-300 opacity-0 pointer-events-none md:hidden" id="menuOverlay"></div>
+<div class="fixed top-0 right-0 h-full w-72 max-w-[85vw] bg-surface z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out md:hidden" id="mobileMenu">
+<div class="flex items-center justify-between px-margin-desktop py-4 border-b border-outline-variant">
+<span class="font-headline-md text-headline-md font-bold text-primary">Menu</span>
+<button class="text-primary p-2 focus:outline-none focus:ring-2 focus:ring-secondary rounded-lg" id="menuClose" aria-label="Close navigation menu">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<ul class="flex flex-col px-margin-desktop py-lg space-y-md" role="list">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="index.html">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="our service.html">Services</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="pricing.html">Pricing</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="about.html">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="faq.html">FAQ</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="contact.html">Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md py-sm" href="prototype.html">Prototype</a></li>
+</ul>
+<div class="px-margin-desktop pt-md border-t border-outline-variant/50">
+<a href="book.html" class="block bg-primary text-on-primary text-center px-lg py-md rounded-lg font-label-md active:scale-95 transition-transform duration-200">Book Now</a>
+</div>
+</nav>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<!-- Hero Section Asymmetric Layout -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center mb-xl">
+<div class="lg:col-span-7">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-md">Let's Get Your Laundry <span class="text-secondary">Sorted</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-lg">
+                    Whether you have a question about our professional care services or want to schedule a bulk pickup, our team is ready to provide the pristine service you deserve.
+                </p>
+<div class="flex flex-wrap gap-md">
+<a class="flex items-center gap-xs bg-[#25D366] text-white px-lg py-md rounded-xl font-label-md hover:opacity-90 transition-opacity" href="https://wa.me/1234567890">
+<span class="material-symbols-outlined icon-filled">chat</span>
+                        WhatsApp Us
+                    </a>
+<div class="flex -space-x-4">
+<div class="w-10 h-10 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Team member" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY1EGd_IO_V5V7g0A49HwxbdV224zh1QHn1TxxTGfy4IDsjFWFqo9FSfd6H3zM7asR9qy4tv8WQTdZUVIc-5ODm0Fm-ygdRWwn2FgTMZQCfs8u89a64GBm5rZIB4IF9I2dRBzXsNEbELxLvZduXMfWf9lpRJCxSi9_YWv8RS624cICcb3emF0Jb-KGMEfgd0AdSGTf7W-26JZkbzW1NBKte5teXygo4-dz9ODFNv4zhmbJsnG_hlk-ZGgyGoox92uOWAd1D6C26kw">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Team member" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDynRvO-0ibu5sA78OUG1INN3hHLtmVw7rcqOLREYbhwXRkr6eX-i_qron7gaiBPe9KsYm-z8W0E170NIQNgLZOAuEqb5b1yZKScruvmITtSDflXO71rK4la0u919SQYhpGdfxu6sss_0FqnNgR6-n3xrlPLdzdY7DI8smA1bO0-96HPpylNwT3sCnumEeEPTDdEdCXdSMhCWjc7GRRNLkDtDeu6q8DlXlBmQKk5TxkoCYvID_1dVpcXI0RN_c5cmDYTbEA4jeA9lk">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Team member" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOoKKhFah_rGxgx121qzraOTKiokqiYsvLSNetL-Gj5KGac4cjYo2zRa8CO0GjLd1LpA_7qwwf5_B_izNYrrABiac-Hv-s7JmVn32gnGlE4u8-fBue11a-QgLxfbJh8mobpGfCqCcnwo1fc3nhHHPGwDvsPboDEcIfJ-5eHYpK4ANZg6TRehD7Zm4vVCh-YxoN-dPloJstIZtp1Py2GQ5CQQ1NAo8n925Ve74WGQ1xv7vDHfY3QLwrAjnd-mYfwgvpJ5E58fnaNHo">
+</div>
+<div class="flex items-center justify-center pl-6 text-label-sm text-on-surface-variant">
+                            Live support active
+                        </div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<img alt="FreshFold Laundry Experience" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB20vOto8X1mC_P-dgzS1H_S1_4JdqkTZ9zJzJspaV-hPbUsavrXMQykiC6ZF1EgKKP5cTl94wr1-k4gXiHdVbZfG7IhnMUV9JHFcL3bvTQM12LJDU01se2pp-mji2tuoqngcSdFZ5VvmyV32i50Q9d0uGHwIUyFgqnp5eDLWAC4nIKg6_Z7vShwEZnFVUhPwnaN3D_gYlEGQA52TNej88p4oJWway6SYTtBxjqyy3MhMCN4lA9aflXKC3je9ePo8PQ-o9fCNB9mMQ">
+
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Contact Form Container (Bento Style 2/3) -->
+<div class="lg:col-span-2 bg-surface-container-lowest border border-outline-variant p-lg md:p-xl rounded-xl soft-shadow bento-card">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg">Send a Message</h2>
+<form id="contactForm" action="#" class="grid grid-cols-1 md:grid-cols-2 gap-lg" method="POST">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant" for="full_name">Full Name</label>
+<input class="bg-surface border border-outline rounded-lg p-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="full_name" name="full_name" placeholder="John Doe" type="text">
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant" for="email">Email Address</label>
+<input class="bg-surface border border-outline rounded-lg p-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="email" name="email" placeholder="john@example.com" type="email">
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant" for="service_type">Service Interest</label>
+<select class="bg-surface border border-outline rounded-lg p-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="service_type" name="service_type">
+<option value="wash_fold">Wash &amp; Fold</option>
+<option value="dry_clean">Dry Cleaning</option>
+<option value="iron_only">Iron Only</option>
+<option value="commercial">Commercial Inquiry</option>
+</select>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant" for="phone">Phone Number</label>
+<input class="bg-surface border border-outline rounded-lg p-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="phone" name="phone" placeholder="+1 (555) 000-0000" type="tel">
+</div>
+<div class="md:col-span-2 flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant" for="message">Your Message</label>
+<textarea class="bg-surface border border-outline rounded-lg p-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all resize-none" id="message" name="message" placeholder="How can we help you today?" rows="4"></textarea>
+</div>
+<div class="md:col-span-2">
+<button class="w-full bg-primary text-on-primary font-label-md py-lg rounded-lg hover:bg-opacity-90 active:scale-95 transition-all flex items-center justify-center gap-md" type="submit">
+                            Send Request
+                            <span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Side Info Column -->
+<div class="flex flex-col gap-gutter">
+<!-- Contact Details Card -->
+<div class="bg-primary p-lg rounded-xl text-on-primary soft-shadow bento-card">
+<h3 class="font-headline-md text-headline-md mb-md">Direct Contact</h3>
+<div class="space-y-lg">
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-container">call</span>
+<div>
+<p class="font-label-md opacity-70">Call Us</p>
+<p class="font-body-md font-bold">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-container">mail</span>
+<div>
+<p class="font-label-md opacity-70">Email Us</p>
+<p class="font-body-md font-bold">hello@freshfold.com</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-container">location_on</span>
+<div>
+<p class="font-label-md opacity-70">Visit Us</p>
+<p class="font-body-md font-bold">123 Cleanliness Way, Laundry District, NY 10001</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Business Hours Card -->
+<div class="bg-surface-container p-lg rounded-xl border border-outline-variant bento-card">
+<h3 class="font-label-md text-primary uppercase tracking-widest mb-md">Business Hours</h3>
+<ul class="space-y-sm">
+<li class="flex justify-between font-body-md">
+<span class="text-on-surface-variant">Mon - Fri</span>
+<span class="text-on-surface font-bold">8:00 AM - 8:00 PM</span>
+</li>
+<li class="flex justify-between font-body-md">
+<span class="text-on-surface-variant">Saturday</span>
+<span class="text-on-surface font-bold">9:00 AM - 6:00 PM</span>
+</li>
+<li class="flex justify-between font-body-md text-error">
+<span class="text-on-surface-variant">Sunday</span>
+<span class="font-bold">Closed</span>
+</li>
+</ul>
+<div class="mt-lg pt-lg border-t border-outline-variant flex gap-md">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary border border-outline-variant hover:bg-primary hover:text-white transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary border border-outline-variant hover:bg-primary hover:text-white transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.245 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.063 1.366-.333 2.633-1.308 3.608-.975.975-2.242 1.245-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.063-2.633-.333-3.608-1.308-.975-.975-1.245-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.245 3.608-1.308 1.266-.058 1.646-.07 4.85-.07zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.058-1.281.072-1.689.072-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.28-.058-1.688-.072-4.947-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary border border-outline-variant hover:bg-primary hover:text-white transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="mt-xl rounded-xl overflow-hidden soft-shadow border border-outline-variant h-[450px] relative">
+<div class="absolute top-md left-md z-10 bg-white p-md rounded-lg soft-shadow max-w-xs">
+<p class="font-label-md text-primary mb-xs">Find us in New York</p>
+<p class="font-body-md text-on-surface-variant text-sm">We provide pickup and delivery services across the greater metropolitan area.</p>
+</div>
+<img alt="Service area map" class="w-full h-full object-cover grayscale brightness-105" data-location="New York, NY" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIT5PouMW5azMg8qgxXFmEZxm0x8yAvSWXSIyEKJgyOyuBWBIAg_S_MmzaLT3wqpuZeaNgwwfxeT6byLYvQeepJabS1rZLQG4ib6DBqAg34CQbtsR3HjIQt9RdYRV9l0HXFnWTHYJhzltX2ASqkDgwn8dW1Ds2UUppDpJ3BmdTYmJ4WnDzmBtFl-aZ9OqBlGYb9FF2J5ohP4Lb9Aioii58hW1DrnwJ90KdrOMXegqK_xvahy7ps8VbCsriZqS-cKlC0ncMO8TEEik">
+<div class="absolute bottom-md right-md z-10">
+<button class="bg-white text-primary font-label-md px-lg py-sm rounded-full soft-shadow hover:bg-surface-container transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined">directions</span>
+                    Get Directions
+                </button>
+</div>
+</section>
+<!-- FAQ CTA -->
+<section class="mt-xl text-center bg-surface-container-high py-xl px-lg rounded-xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">Have quick questions?</h2>
+<p class="font-body-md text-on-surface-variant mb-lg max-w-xl mx-auto">Check out our frequently asked questions about pricing, turnaround times, and specialty item handling.</p>
+<a class="inline-flex items-center gap-md font-label-md text-secondary group" href="#">
+                Visit the FAQ Page
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-tertiary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-desktop py-xl">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-tertiary-fixed mb-md">FreshFold</div>
+<p class="text-tertiary-fixed-dim font-body-md">Professional Care for Your Clothes. Experience the ultimate in laundry convenience and quality.</p>
+<div class="flex gap-md flex-wrap mt-md">
+<a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+<a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+<a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+<a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+<a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="text-tertiary-fixed hover:text-white hover:scale-110 transition-all duration-200 inline-flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-md uppercase tracking-widest">Services</h4>
+<ul class="space-y-sm">
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Wash &amp; Fold</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Dry Cleaning</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Commercial</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Pickup &amp; Delivery</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-md uppercase tracking-widest">Company</h4>
+<ul class="space-y-sm">
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">About Us</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Pricing</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Reviews</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Service Areas</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-md uppercase tracking-widest">Support</h4>
+<ul class="space-y-sm">
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md underline" href="#">Contact Us</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-tertiary-fixed-dim hover:text-on-primary transition-colors font-body-md" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop py-lg border-t border-tertiary-container text-center text-tertiary-fixed-dim font-label-sm">
+            © 2024 FreshFold Laundry Services. All rights reserved. Professional Care for Your Clothes.
+        </div>
+<div class="max-w-7xl mx-auto px-margin-desktop pb-lg">
+            <div class="flex items-center justify-center gap-sm flex-wrap">
+                <img alt="Craft Idea's Studio Logo" class="object-contain craft-logo" src="BOX LOGO VERSION 2.png">
+                <span class="font-label-sm text-label-sm text-tertiary-fixed-dim">
+                    Made By: <a href="https://sites.google.com/view/craft-ideas-studio/home" target="_blank" rel="noopener noreferrer" class="text-secondary-container hover:text-white transition-colors duration-200 hover:underline">Craft Idea's Studio</a>
+                </span>
+            </div>
+        </div>
+</footer>
+<script src="script.js" defer></script>
+</body></html>
